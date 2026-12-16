@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Trajetória de Zhulliya: nível 1 HTML, nível 2 JavaScript fullstack em andamento, nível 3 React e TypeScript em breve">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Trajetória de Zhulliya: nível 1 HTML e CSS, nível 2 JavaScript fullstack em andamento, nível 3 React e TypeScript em breve">
   <!-- Banner cyberpunk: três degraus, um para cada nível da trajetória -->
   <style>
     text { font-family: 'SFMono-Regular', Menlo, Consolas, 'Courier New', monospace; font-weight: 700; }
@@ -31,7 +31,7 @@
   <!-- nível 1 -->
   <rect x="60" y="262" width="340" height="102" rx="6" fill="#0d0826" stroke="#00e5ff" stroke-width="3"/>
   <text x="80" y="292" font-size="15" fill="#00e5ff">NÍVEL 01</text>
-  <text x="80" y="322" font-size="24" fill="#ffffff">HTML</text>
+  <text x="80" y="322" font-size="24" fill="#ffffff">HTML e CSS</text>
   <text x="80" y="348" font-size="14" fill="#9d93c9">[ concluído ]</text>
 
   <!-- nível 2: onde estou agora -->
