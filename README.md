@@ -8,7 +8,7 @@ Estudante de desenvolvimento de software. Este perfil é o meu mapa: cada reposi
 
 | Nível | O que treino | Repositório | Status |
 | --- | --- | --- | --- |
-| `01` | HTML e CSS: estrutura e aparência da página | [hello-word](https://github.com/Zhulliya/hello-word) | `concluído` |
+| `01` | HTML e CSS: estrutura e aparência da página | [hello-word](https://github.com/Zhulliya/hello-word) · [abrir o quiz](https://zhulliya.github.io/hello-word/) | `concluído` |
 | `02` | JavaScript fullstack: telas, servidor, login e banco de dados | [planejamento-financeiro](https://github.com/Zhulliya/planejamento-financeiro) | `em andamento` |
 | `03` | React e TypeScript | a caminho | `bloqueado` |
 
